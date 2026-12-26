@@ -1,5 +1,4 @@
 Rank,Ticker,Company,WR_5,WR_10,WR_20,AVG_5,AVG_10,AVG_20,AvgWin_5,AvgLoss_5,AvgWin_10,AvgLoss_10,AvgWin_20,AvgLoss_20,Sample,Edge_Score,Characteristic,Sample_Score,Cluster_Score,Stability_Score,Quality_Score,Sniper_Score,Sharia
 1,ATER,"Aterian, Inc.",60.0,80.0,80.0,6.04,12.32,61.39,12.52,-3.69,17.87,-9.88,79.69,-11.8,5,20.864,COMPOUNDER,0.3162,0.6,0.5398,0.4853,74.26,Halal
-2,TEF.MC,"Telefónica, S.A.",15.0,30.0,35.0,-1.99,-2.42,-2.03,1.03,-2.52,1.68,-4.18,3.39,-4.95,20,-0.5783,ERRATIC,0.6325,0.4,0.2843,0.4389,17.77,Not Covered
-3,FNKO,"Funko, Inc.",26.67,13.33,46.67,-4.58,-6.11,-3.3,3.19,-7.41,4.69,-7.77,5.99,-11.43,15,-1.192,ERRATIC,0.5477,0.4,0.5024,0.4834,15.04,Not Halal
-4,AMC,"AMC Entertainment Holdings, Inc.",23.08,15.38,0.0,-9.77,-12.23,-13.79,8.84,-15.35,11.7,-16.58,0.0,-13.79,13,-5.9753,ERRATIC,0.5099,0.7692,0.7919,0.6903,1.26,Not Halal
+2,FNKO,"Funko, Inc.",26.67,13.33,46.67,-4.58,-6.11,-3.3,3.19,-7.41,4.69,-7.77,5.99,-11.43,15,-1.192,ERRATIC,0.5477,0.4,0.5024,0.4834,15.04,Not Halal
+3,AMC,"AMC Entertainment Holdings, Inc.",23.08,15.38,0.0,-9.77,-12.23,-13.79,8.84,-15.35,11.7,-16.58,0.0,-13.79,13,-5.9753,ERRATIC,0.5099,0.7692,0.7919,0.6903,1.26,Not Halal
